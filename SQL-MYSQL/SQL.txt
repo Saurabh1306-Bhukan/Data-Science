@@ -1,0 +1,86 @@
+# SQL - (Structured Query Language)
+  - SQL is a programming language used to interact with relational databases.
+
+- SQL :- It is a collection of data in a format that can be easily accessed.
+
+  - Why database?
+        > can store large data
+        > features like security, scalability etc.
+        > Easier to insert, update or delete data
+
+- SQL v/s NoSQL :-
+  
+       SQL                   |          NoSQL
+> Relational database        | > Non Relational database
+  (data stored in tables)    |   ( data stored in document/key-val/graphs etc.)
+                             |
+> eg - MySQL, Oracle,        | > eg - MongoDB, Cassandra, Neo4j etc.
+   PostgreSQL etc.           | 
+
+- commands:-
+ 
+ > CREATE DATABASE db_name;
+
+ > DROP DATABASE db_name;
+
+ > USE db_name;
+
+ > CREATE TABLE table_name (
+    column_name1 datatype constraint,
+    column_name2 datatype constraint,
+    column_name1 datatype constraint
+  );
+  ex:- 
+    CREATE TABLE student (
+    rollno INT,
+    name VARCHAR(30),
+    age INT
+    );
+
+> INSERT INTO table_name
+  VALUES
+  (101, "adam", 12),
+  (102, "bob", 14);
+
+  ex:-
+     INSERT INTO student
+     VALUES
+     (101, "adam", 12),
+     (102, "bob", 14);
+
+
+> SELECT * FROM table_name;     // use to check data
+> SELECT col1, col2 FROM table_name; 
+
+- Database Queries :-
+ > CREATE DATABASE db_name;
+ > CREATE DATABASE IF NOT EXISTS db_name;
+ > DROP DATABASE db_name;
+ > DROP DATABASE IF EXISTS db_name;
+ > SHOW DATABASES;
+ > SHOW TABLES;
+
+- Table Queries :-
+   > CREATE
+   > INSERT
+   > Update
+   > Alter
+   > Turncate
+   > Delete
+
+- constraints :-
+   Rules for data in the table.
+
+   > NOT NULL :- columns can't have a null value.
+   > UNIQUE :- all values in column are diffrent
+   > DEFAULT :- sets the default value of a column.
+   > CHECK :- it can limit the values allowed in a column.
+
+     *- CONSTRAINTS CHECK (age >= 18);
+
+- Where Clause:-
+  To define some conditions
+
+  SELECT col1, col2 FROM table_name
+  WHERE conditions;
+
